@@ -1,12 +1,3 @@
-# Grime
-
-Anytime, anywhere. 
-
-### Deployment
-View Grime's live website here: [Grime Deployment Page](http://daniel-ferdiansyah-grime.pbp.cs.ui.ac.id/)
-
----
-
 ## Tugas 2 - PBP 24/25
 
 ## Langkah Implementasi
