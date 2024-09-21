@@ -9,11 +9,11 @@ View Grime's live website here: [Grime Deployment Page](http://daniel-ferdiansya
 
 ## Tugas 3 - PBP 24/25
 
-### Mengapa kita memerlukan data delivery dalam pengimplementasian sebuah platform?
+## Mengapa kita memerlukan data delivery dalam pengimplementasian sebuah platform?
 
 Data delivery diperlukan dalam pengimplementasian sebuah platform karena memastikan bahwa data dapat diakses dan diproses secara efisien dari sumber ke tujuan, baik itu antar server, perangkat, atau pengguna akhir. Ini penting untuk menjaga performa platform, memberikan respon yang cepat, serta memastikan integritas dan keamanan data. Selain itu, mekanisme data delivery yang andal memungkinkan platform untuk mendukung berbagai fungsionalitas seperti real-time processing, analisis data, sinkronisasi antar sistem, dan pengalaman pengguna yang optimal. Tanpa data delivery yang efektif, platform bisa mengalami bottleneck, latensi, dan inkonsistensi data.
 
-### Mana yang lebih baik antara XML dan JSON? Mengapa JSON lebih populer dibandingkan XML?
+## Mana yang lebih baik antara XML dan JSON? Mengapa JSON lebih populer dibandingkan XML?
 
 JSON umumnya dianggap lebih baik daripada XML untuk banyak kasus, terutama dalam pengembangan web dan aplikasi modern. Ada beberapa alasan mengapa JSON lebih populer dibandingkan XML:
 
@@ -35,7 +35,7 @@ JSON lebih mudah dibaca oleh manusia karena strukturnya yang menyerupai objek da
 
 Overall, JSON lebih cocok untuk aplikasi modern yang mengutamakan kecepatan, simplicity, dan efisiensi.
 
-### Fungsi dari method `is_valid()` pada form Django
+## Fungsi dari method `is_valid()` pada form Django
 
 Method `is_valid()` pada form Django berfungsi untuk memeriksa apakah data yang di-submit ke form memenuhi validasi yang telah ditentukan. Method ini melakukan beberapa hal penting:
 
@@ -47,7 +47,7 @@ Method `is_valid()` pada form Django berfungsi untuk memeriksa apakah data yang 
 
 Kita membutuhkan method ini untuk memastikan bahwa data yang dikirim oleh pengguna tidak mengandung kesalahan atau input yang tidak sesuai sebelum diproses lebih lanjut, misalnya sebelum menyimpan data ke database. Validasi ini mencegah terjadinya error atau kerusakan data di sistem.
 
-### Mengapa kita membutuhkan csrf_token saat membuat form di Django? Apa yang dapat terjadi jika kita tidak menambahkan csrf_token pada form Django? Bagaimana hal tersebut dapat dimanfaatkan oleh penyerang?
+## Mengapa kita membutuhkan csrf_token saat membuat form di Django? Apa yang dapat terjadi jika kita tidak menambahkan csrf_token pada form Django? Bagaimana hal tersebut dapat dimanfaatkan oleh penyerang?
 
 Kita membutuhkan `csrf_token` saat membuat form di Django untuk melindungi aplikasi dari serangan *Cross-Site Request Forgery* (CSRF). CSRF adalah jenis serangan di mana penyerang mencoba memaksa pengguna yang sudah terautentikasi di suatu situs untuk melakukan aksi yang tidak diinginkan tanpa sepengetahuan mereka.
 
