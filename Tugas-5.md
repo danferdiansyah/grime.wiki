@@ -1,3 +1,5 @@
+## Tugas 5 - PBP 24/25
+
 ## Urutan Prioritas CSS Selector
 Jika beberapa CSS selector diterapkan pada elemen HTML yang sama, CSS menggunakan aturan spesifisitas (specificity) untuk menentukan selector mana yang akan diprioritaskan. Berikut urutan prioritasnya:
 
